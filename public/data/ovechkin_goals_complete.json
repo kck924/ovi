@@ -2,9 +2,9 @@
   "metadata": {
     "player": "Alex Ovechkin",
     "playerId": 8471214,
-    "fetchedAt": "2026-12-05T07:10:37.702Z",
+    "fetchedAt": "2026-12-06T07:10:31.439Z",
     "source": "NHL API",
-    "regularSeasonGoals": 930,
+    "regularSeasonGoals": 931,
     "playoffGoals": 77
   },
   "stats": {
@@ -30,7 +30,7 @@
       "2023": 23,
       "2024": 41,
       "2025": 42,
-      "2026": 18
+      "2026": 19
     },
     "byOpponent": {
       "CBJ": 28,
@@ -58,7 +58,7 @@
       "COL": 13,
       "VAN": 16,
       "EDM": 18,
-      "CGY": 19,
+      "CGY": 20,
       "MIN": 21,
       "LAK": 13,
       "SJS": 19,
@@ -242,7 +242,7 @@
       "Yaroslav Askarov": 2,
       "Alex Nedeljkovic": 4,
       "Samuel Ersson": 3,
-      "Dustin Wolf": 2,
+      "Dustin Wolf": 3,
       "Pyotr Kochetkov": 4,
       "Cayden Primeau": 1,
       "Ilya Samsonov": 2,
@@ -365,7 +365,7 @@
       "Trevor van Riemsdyk": 12,
       "Aliaksei Protas": 16,
       "Garnet Hathaway": 3,
-      "Dylan Strome": 59,
+      "Dylan Strome": 60,
       "Erik Gustafsson": 6,
       "Sonny Milano": 3,
       "Gabriel Carlsson": 1,
@@ -388,7 +388,7 @@
       "Ryan Leonard": 3,
       "Justin Sourdif": 1,
       "Declan Chisholm": 1,
-      "Cole Hutson": 1,
+      "Cole Hutson": 2,
       "Ilya Protas": 1
     },
     "byShotType": {
@@ -396,7 +396,7 @@
       "wrist": 399,
       "backhand": 54,
       "tip-in": 44,
-      "snap": 210,
+      "snap": 211,
       "deflected": 8
     },
     "topAssisters": [
@@ -418,7 +418,7 @@
       ],
       [
         "Dylan Strome",
-        59
+        60
       ],
       [
         "Marcus Johansson",
@@ -20707,6 +20707,28 @@
       "secondaryAssist": "Aliaksei Protas",
       "careerGoalNum": 930,
       "opponent": "SEA",
+      "goalType": "EV"
+    },
+    {
+      "gameId": 2026020468,
+      "gameDate": "2026-12-05",
+      "period": 2,
+      "time": "19:13",
+      "xCoord": -74,
+      "yCoord": -23,
+      "shotType": "snap",
+      "goalieId": 8481692,
+      "assist1Id": 8484873,
+      "assist2Id": 8478440,
+      "homeTeam": "CGY",
+      "awayTeam": "WSH",
+      "isHome": false,
+      "isPlayoffs": false,
+      "goalieName": "Dustin Wolf",
+      "primaryAssist": "Cole Hutson",
+      "secondaryAssist": "Dylan Strome",
+      "careerGoalNum": 931,
+      "opponent": "CGY",
       "goalType": "EV"
     },
     {

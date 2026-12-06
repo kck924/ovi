@@ -16239,5 +16239,22 @@
       "awayTeam": "SEA",
       "isHome": true
     }
+  ],
+  "game_2026020468": [
+    {
+      "gameId": 2026020468,
+      "gameDate": "2026-12-05",
+      "period": 2,
+      "time": "19:13",
+      "xCoord": -74,
+      "yCoord": -23,
+      "shotType": "snap",
+      "goalieId": 8481692,
+      "assist1Id": 8484873,
+      "assist2Id": 8478440,
+      "homeTeam": "CGY",
+      "awayTeam": "WSH",
+      "isHome": false
+    }
   ]
 }
