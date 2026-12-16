@@ -16256,5 +16256,21 @@
       "awayTeam": "WSH",
       "isHome": false
     }
+  ],
+  "game_2026020546": [
+    {
+      "gameId": 2026020546,
+      "gameDate": "2026-12-15",
+      "period": 2,
+      "time": "09:40",
+      "xCoord": -70,
+      "yCoord": 26,
+      "shotType": "snap",
+      "goalieId": 8479979,
+      "assist1Id": 8478440,
+      "homeTeam": "DAL",
+      "awayTeam": "WSH",
+      "isHome": false
+    }
   ]
 }

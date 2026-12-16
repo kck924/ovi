@@ -2,9 +2,9 @@
   "metadata": {
     "player": "Alex Ovechkin",
     "playerId": 8471214,
-    "fetchedAt": "2026-12-15T07:14:29.613Z",
+    "fetchedAt": "2026-12-16T07:10:35.103Z",
     "source": "NHL API",
-    "regularSeasonGoals": 931,
+    "regularSeasonGoals": 932,
     "playoffGoals": 77
   },
   "stats": {
@@ -30,7 +30,7 @@
       "2023": 23,
       "2024": 41,
       "2025": 42,
-      "2026": 19
+      "2026": 20
     },
     "byOpponent": {
       "CBJ": 28,
@@ -48,7 +48,7 @@
       "BOS": 30,
       "PHI": 54,
       "CHI": 18,
-      "DAL": 13,
+      "DAL": 14,
       "ANA": 14,
       "PHX": 3,
       "STL": 22,
@@ -224,7 +224,7 @@
       "Thatcher Demko": 4,
       "Chris Driedger": 1,
       "Elvis Merzlikins": 4,
-      "Jake Oettinger": 2,
+      "Jake Oettinger": 3,
       "Nico Daws": 3,
       "Tristan Jarry": 2,
       "Samuel Montembeault": 3,
@@ -365,7 +365,7 @@
       "Trevor van Riemsdyk": 12,
       "Aliaksei Protas": 16,
       "Garnet Hathaway": 3,
-      "Dylan Strome": 60,
+      "Dylan Strome": 61,
       "Erik Gustafsson": 6,
       "Sonny Milano": 3,
       "Gabriel Carlsson": 1,
@@ -396,7 +396,7 @@
       "wrist": 399,
       "backhand": 54,
       "tip-in": 44,
-      "snap": 211,
+      "snap": 212,
       "deflected": 8
     },
     "topAssisters": [
@@ -418,7 +418,7 @@
       ],
       [
         "Dylan Strome",
-        60
+        61
       ],
       [
         "Marcus Johansson",
@@ -20729,6 +20729,27 @@
       "secondaryAssist": "Dylan Strome",
       "careerGoalNum": 931,
       "opponent": "CGY",
+      "goalType": "EV"
+    },
+    {
+      "gameId": 2026020546,
+      "gameDate": "2026-12-15",
+      "period": 2,
+      "time": "09:40",
+      "xCoord": -70,
+      "yCoord": 26,
+      "shotType": "snap",
+      "goalieId": 8479979,
+      "assist1Id": 8478440,
+      "homeTeam": "DAL",
+      "awayTeam": "WSH",
+      "isHome": false,
+      "isPlayoffs": false,
+      "goalieName": "Jake Oettinger",
+      "primaryAssist": "Dylan Strome",
+      "secondaryAssist": null,
+      "careerGoalNum": 932,
+      "opponent": "DAL",
       "goalType": "EV"
     },
     {
