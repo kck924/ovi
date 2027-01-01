@@ -2,9 +2,9 @@
   "metadata": {
     "player": "Alex Ovechkin",
     "playerId": 8471214,
-    "fetchedAt": "2026-12-31T07:10:25.410Z",
+    "fetchedAt": "2027-01-01T07:10:43.175Z",
     "source": "NHL API",
-    "regularSeasonGoals": 932,
+    "regularSeasonGoals": 933,
     "playoffGoals": 77
   },
   "stats": {
@@ -30,10 +30,10 @@
       "2023": 23,
       "2024": 41,
       "2025": 42,
-      "2026": 20
+      "2026": 21
     },
     "byOpponent": {
-      "CBJ": 28,
+      "CBJ": 29,
       "NYR": 46,
       "CAR": 53,
       "FLA": 45,
@@ -177,7 +177,7 @@
       "Viktor Fasth": 2,
       "Robin Lehner": 4,
       "John Gibson": 4,
-      "Cam Talbot": 7,
+      "Cam Talbot": 8,
       "Keith Kinkaid": 4,
       "Scott Darling": 4,
       "Michael Hutchinson": 3,
@@ -365,7 +365,7 @@
       "Trevor van Riemsdyk": 12,
       "Aliaksei Protas": 16,
       "Garnet Hathaway": 3,
-      "Dylan Strome": 61,
+      "Dylan Strome": 62,
       "Erik Gustafsson": 6,
       "Sonny Milano": 3,
       "Gabriel Carlsson": 1,
@@ -389,14 +389,15 @@
       "Justin Sourdif": 1,
       "Declan Chisholm": 1,
       "Cole Hutson": 2,
-      "Ilya Protas": 1
+      "Ilya Protas": 1,
+      "Vincent Desharnais": 1
     },
     "byShotType": {
       "slap": 215,
       "wrist": 399,
       "backhand": 54,
       "tip-in": 44,
-      "snap": 212,
+      "snap": 213,
       "deflected": 8
     },
     "topAssisters": [
@@ -418,7 +419,7 @@
       ],
       [
         "Dylan Strome",
-        61
+        62
       ],
       [
         "Marcus Johansson",
@@ -20750,6 +20751,28 @@
       "secondaryAssist": null,
       "careerGoalNum": 932,
       "opponent": "DAL",
+      "goalType": "EV"
+    },
+    {
+      "gameId": 2026020645,
+      "gameDate": "2026-12-31",
+      "period": 2,
+      "time": "02:18",
+      "xCoord": 78,
+      "yCoord": 18,
+      "shotType": "snap",
+      "goalieId": 8475660,
+      "assist1Id": 8478440,
+      "assist2Id": 8479576,
+      "homeTeam": "CBJ",
+      "awayTeam": "WSH",
+      "isHome": false,
+      "isPlayoffs": false,
+      "goalieName": "Cam Talbot",
+      "primaryAssist": "Dylan Strome",
+      "secondaryAssist": "Vincent Desharnais",
+      "careerGoalNum": 933,
+      "opponent": "CBJ",
       "goalType": "EV"
     },
     {

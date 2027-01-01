@@ -16272,5 +16272,22 @@
       "awayTeam": "WSH",
       "isHome": false
     }
+  ],
+  "game_2026020645": [
+    {
+      "gameId": 2026020645,
+      "gameDate": "2026-12-31",
+      "period": 2,
+      "time": "02:18",
+      "xCoord": 78,
+      "yCoord": 18,
+      "shotType": "snap",
+      "goalieId": 8475660,
+      "assist1Id": 8478440,
+      "assist2Id": 8479576,
+      "homeTeam": "CBJ",
+      "awayTeam": "WSH",
+      "isHome": false
+    }
   ]
 }
